@@ -1,0 +1,11 @@
+flask
+flask-cors
+python-dotenv
+langchain
+langchain-ollama
+langchain-core
+langchain-community
+chromadb
+paramiko
+psycopg2-binary
+sshtunnel
